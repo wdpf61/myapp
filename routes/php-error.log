@@ -61,3 +61,10 @@ Stack trace:
 #3 X:\xampp\htdocs\batch73\myapp\index.php(38): require('X:\\xampp\\htdocs...')
 #4 {main}
   thrown in X:\xampp\htdocs\batch73\myapp\api\UserController.php on line 15
+[15-Dec-2026 16:19:03 Asia/Dhaka] PHP Fatal error:  Uncaught TypeError: response(): Argument #1 ($data) must be of type array, stdClass given, called in X:\xampp\htdocs\batch73\myapp\api\CustomerController.php on line 8 and defined in X:\xampp\htdocs\batch73\myapp\lib\lib.php:45
+Stack trace:
+#0 X:\xampp\htdocs\batch73\myapp\api\CustomerController.php(8): response(Object(stdClass))
+#1 X:\xampp\htdocs\batch73\myapp\routes\api.php(83): CustomerController->find('1', Array)
+#2 X:\xampp\htdocs\batch73\myapp\index.php(47): require('X:\\xampp\\htdocs...')
+#3 {main}
+  thrown in X:\xampp\htdocs\batch73\myapp\lib\lib.php on line 45

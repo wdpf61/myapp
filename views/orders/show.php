@@ -181,30 +181,17 @@
                         </tr>
                     </thead>
                     <tbody>
+                         <?php foreach($order_details as $order_detail): ?>
                         <tr>
-                            <td>1</td>
-                            <td>Wireless Mouse</td>
-                            <td>ACC-014</td>
-                            <td class="text-end">2</td>
-                            <td class="text-end">৳650.00</td>
-                            <td class="text-end">৳1,300.00</td>
+                            <td><?= $order_detail->id ?></td>
+                            <td><?= $order_detail->name ?></td>
+                            <td><?= $order_detail->sku ?></td>
+                            <td><?= $order_detail->qty ?></td>
+                            <td><?= $order_detail->price ?></td>
+                            <td><?= ($order_detail->price * $order_detail->qty) ?></td>
+                            
                         </tr>
-                        <tr>
-                            <td>2</td>
-                            <td>USB-C Cable</td>
-                            <td>CBL-022</td>
-                            <td class="text-end">3</td>
-                            <td class="text-end">৳250.00</td>
-                            <td class="text-end">৳750.00</td>
-                        </tr>
-                        <tr>
-                            <td>3</td>
-                            <td>Notebook A5</td>
-                            <td>STN-003</td>
-                            <td class="text-end">4</td>
-                            <td class="text-end">৳80.00</td>
-                            <td class="text-end">৳320.00</td>
-                        </tr>
+                         <?php endforeach ?>
                     </tbody>
                 </table>
             </div>
